@@ -1,0 +1,16 @@
+/node_modules
+/.next/
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets and local Vercel link
+.env*
+!.env.example
+.vercel
+
+# local dev database
+.data/
+
+# browser test artifacts
+.playwright-mcp/

@@ -1,0 +1,10 @@
+<svg viewBox="-2 -9.5 67 67" fill="none" xmlns="http://www.w3.org/2000/svg">
+<style>
+  .mark { fill: #000; }
+  @media (prefers-color-scheme: dark) { .mark { fill: #fff; } }
+</style>
+<path class="mark" d="M7.992 34L3.41237e-06 8.8H10.44L14.472 23.092L18.576 8.8H27.936L31.968 23.704L36.216 8.8H46.512L38.52 34H26.604L23.256 21.616L19.692 34H7.992Z"/>
+<rect class="mark" x="49.8182" y="9" width="6.6831" height="17.8219" transform="rotate(45 49.8182 9)"/>
+<rect class="mark" x="37.2162" y="21.6016" width="6.68321" height="17.8216" transform="rotate(-45 37.2162 21.6016)"/>
+<rect class="mark" width="6.68316" height="17.8217" transform="matrix(8.59796e-06 -1 -1 8.59796e-06 59.2539 25.1191)"/>
+</svg>
