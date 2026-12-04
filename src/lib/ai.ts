@@ -74,9 +74,7 @@ export async function withFallback<T>(
  */
 export type OnStreamError = (error: unknown) => void;
 
-// ---------------------------------------------------------------------------
 // Extract: case document -> requirements + deadlines
-// ---------------------------------------------------------------------------
 
 const requirementSchema = z.object({
   title: z.string().describe("Short imperative label, max ~8 words"),
@@ -135,9 +133,7 @@ export function streamExtraction(candidate: Candidate, document: DocumentPart, o
   });
 }
 
-// ---------------------------------------------------------------------------
 // Compare: requirements + the user's own work -> a verdict per requirement
-// ---------------------------------------------------------------------------
 
 const verdictSchema = z.object({
   ref: z.string().describe("The requirement reference exactly as given, e.g. R3"),
